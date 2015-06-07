@@ -21,4 +21,5 @@ one can use the existing octave or matlab code directly in Octaudio.
 
 - [Simple examples](simple_examples)
 - [Overview](overview)
+- [Commands](oca_commands)
 
