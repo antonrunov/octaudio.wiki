@@ -1,0 +1,7 @@
+- [Main page](Home.md)
+- [Readme](../blob/master/README.md)
+- [Screenshots](screenshots.md)
+- [Installation](../blob/master/doc/install.txt)
+- [Building](../blob/master/doc/build.txt)
+- [Commands](oca_commands.md)
+- [Shortcuts](shortcuts.md)
