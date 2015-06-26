@@ -27,7 +27,7 @@ and the algorithm itself should be considered just as an example.
   ```
   estimate_envelop( 2.0 )
   ```
-  The argument is average window length (in seconds). It can be smaller (0.3 - 1.0) for
+  The argument is averaging window length (in seconds). It can be smaller (0.3 - 1.0) for
   aggressive speech compression, or larger (5.0 - 15.0) for music.
 
   ![](/antonrunov/octaudio/wiki/screenshots/demo_drc_envelop.png)
