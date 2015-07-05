@@ -1,5 +1,7 @@
 There are few really quick and simple examples in this section, just to help you to
-figure out what you can do with Octaudio.
+figure out what you can do with Octaudio. See
+[demos](/antonrunov/octaudio/wiki/Demo:-dynamic-range-compression) page for more
+complicated examples.
 
 Octaudio UI consists of two parts, the data viewer and the console. Unlike typical
 consoles, octaudio console uses separated areas for command editor and output log. This

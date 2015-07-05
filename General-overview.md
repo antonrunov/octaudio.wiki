@@ -42,7 +42,8 @@ implemented with an octave script.
 There is a number of special built-in commands to access objects and their
 properties in Octaudio. These commands are grouped by the type of the operand, and are
 named by "oca_TYPE_OPNAME" pattern. For example oca_track_add, oca_data_get, etc. See
-the detailed list of the types and commands later.
+the detailed list of the types and commands in the
+[commands](/antonrunov/octaudio/wiki/Commands) page.
 
 The operand object for a command can be specified by one of the following ways.
 
