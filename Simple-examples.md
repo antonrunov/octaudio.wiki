@@ -1,5 +1,3 @@
-#### Simple examples
-
 There are few really quick and simple examples in this section, just to help you to
 figure out what you can do with Octaudio.
 

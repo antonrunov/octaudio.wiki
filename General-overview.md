@@ -1,5 +1,3 @@
-#### General Overview
-
 The main objects in Octaudio are tracks and track groups. Track is a container for data
 blocks at the specific sample rate. Track data is always a double precision floating
 point. There are no limits for data values, any scale can be used.

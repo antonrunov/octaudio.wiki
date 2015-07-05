@@ -1,5 +1,3 @@
-####  Shortcuts
-
 - Global
 ```
     Ctrl+T                  - add group

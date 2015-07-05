@@ -1,5 +1,3 @@
-####  Octaudio octave commands
-
 ##### Object properties handling
 
 There is a number of commands to work with the object

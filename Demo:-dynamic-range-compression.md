@@ -1,7 +1,7 @@
 This demo illustrates Octaudio usage for developing dynamic range compression algorithm.
 
 The demo consists of several scripts implementing different steps of the
-algorithm. The scripts use the [group context](/antonrunov/octaudio/wiki/oca_commands#context-commands)
+algorithm. The scripts use the [group context](/antonrunov/octaudio/wiki/Commands#context-commands)
 to store the state, so you can process several samples in different tabs independently.
 You can download the scripts [here](/antonrunov/octaudio/wiki/octaudio_demo_drc.zip).
 

@@ -19,7 +19,7 @@ results, and display all that stuff in a convenient form with a single command. 
 one can use the existing octave or matlab code directly in Octaudio.
 
 
-- [Simple examples](simple_examples)
-- [Overview](overview)
-- [Commands](oca_commands)
+- [Simple examples](/antonrunov/octaudio/wiki/Simple-examples)
+- [Overview](/antonrunov/octaudio/wiki/General-overview)
+- [Commands](/antonrunov/octaudio/wiki/Commands)
 
