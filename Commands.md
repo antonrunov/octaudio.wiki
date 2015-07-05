@@ -75,6 +75,14 @@ will always write a continuous data block with concatenated data.
 Remove all data from the specified track or tracks.
 
 ```
+oca_data_delete( [t_spec], [id], [group_id] )
+[blocks, starts] = oca_data_delete( [t_spec], [id], [group_id] )
+```
+Delete data within the specified interval `t_spec`. Returns deleted data blocks
+as a cell array of numeric arrays. The second returned value `starts` is an array
+of start positions of the data blocks;
+
+```
   list = oca_data_listblocks( [t_spec], [id], [group_id] )
 ```
 List data blocks  within the specified interval `t_spec`.
@@ -82,7 +90,30 @@ Returns 2 x N matrix. Each column is a vector of the form `[time; duration]`, th
 `list(1,:)` gives the starting times of the blocks, and `list(2,:)` gives the
 durations.
 
+```
+[blocks, starts] = oca_data_getblocks( [t_spec], [id], [group_id] )
+```
+Get all data blocks within the specified interval `t_spec`. Returned values are the
+same as for `oca_data_delete` function.
 
+```
+dt = oca_data_moveblocks( dt, [t_spec], [id], [group_id] )
+```
+Shift the data blocks on `dt` or up to the next block. Returns the actual shift
+value.
+
+```
+t_split = oca_data_split( ["cursor"], [id], [group_id] )
+t_split = oca_data_split( t, [id], [group_id] )
+```
+Split data block at the time t or the cursor position. Returns start time of the
+new block, or `nan` if there is no data block at the specified position.
+
+```
+ret = oca_data_join( [t_spec], [id], [group_id] )
+```
+Join all data blocks within the specified interval into single block. Returns the
+number of joined blocks.
 
 
 ##### Track commands
