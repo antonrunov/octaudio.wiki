@@ -4,5 +4,5 @@
 - [Demos](/antonrunov/octaudio/wiki/Demo:-dynamic-range-compression)
 - [Installation](/antonrunov/octaudio/blob/master/doc/install.txt)
 - [Building](/antonrunov/octaudio/blob/master/doc/build.txt)
-- [Commands](/antonrunov/octaudio/wiki/Commands)
-- [Shortcuts](/antonrunov/octaudio/wiki/Shortcuts)
+- [Commands](/antonrunov/octaudio/blob/master/doc/commands.md)
+- [Shortcuts](/antonrunov/octaudio/blob/master/doc/shortcuts.txt)
