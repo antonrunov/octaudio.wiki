@@ -3,7 +3,13 @@ This demo illustrates Octaudio usage for developing dynamic range compression al
 The demo consists of several scripts implementing different steps of the
 algorithm. The scripts use the [group context](/antonrunov/octaudio/wiki/Commands#context-commands)
 to store the state, so you can process several samples in different tabs independently.
-You can download the scripts [here](/antonrunov/octaudio/wiki/octaudio_demo_drc.zip).
+
+- [apply_gain.m](/antonrunov/octaudio/wiki/demo-drc/apply_gain.m)
+- [calc_levels.m](/antonrunov/octaudio/wiki/demo-drc/calc_levels.m)
+- [check_track.m](/antonrunov/octaudio/wiki/demo-drc/check_track.m)
+- [estimate_envelop.m](/antonrunov/octaudio/wiki/demo-drc/estimate_envelop.m)
+- [load_sample.m](/antonrunov/octaudio/wiki/demo-drc/load_sample.m)
+- [unmute.m](/antonrunov/octaudio/wiki/demo-drc/unmute.m)
 
 Please note that the aim of this tutorial is to demonstrate the usage of Octaudio, not the DRC,
 and the algorithm itself should be considered just as an example.
